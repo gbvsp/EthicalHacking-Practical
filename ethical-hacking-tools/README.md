@@ -5,7 +5,7 @@
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 **These tools are for educational purposes and authorised security testing only.**  
 Only use them on systems you own or have explicit written permission to test.  
@@ -169,5 +169,5 @@ Topics covered: Network hacking, MITM attacks, malware development, web pentesti
 
 **Gopal Boddapati**  
 MSc Cybersecurity — University of Hertfordshire, UK (First Class)  
-📧 gopalbvs@outlook.com  
-🔗 [LinkedIn](https://linkedin.com/in/gopal-boddapati) | [SailPoint Portfolio](https://gopalbvs.github.io/sailpoint-portfolio)
+gopalboddapati18@gmail.com
+[LinkedIn](www.linkedin.com/in/gopal18) 
